@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Navigation from "@/components/Navigation";
-import {ThemeProvider} from "next-themes";
+import NavBar from "@/components/navbar/NavBar";
+import GlobalProviders from "@/components/GlobalProviders";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -29,15 +29,10 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background`}
       >
-        <ThemeProvider
-            attribute="class"
-            defaultTheme="system"
-            enableSystem
-            disableTransitionOnChange
-        >
-            <Navigation />
+        <GlobalProviders>
+            <NavBar />
             {children}
-        </ThemeProvider>
+        </GlobalProviders>
       </body>
     </html>
   );
