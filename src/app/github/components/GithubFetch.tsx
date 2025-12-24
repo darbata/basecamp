@@ -4,7 +4,7 @@ import { useAuth } from "react-oidc-context";
 import {useConnectGithub} from "@/data/useConnectGithub";
 import {useSearchParams} from "next/navigation";
 import {useEffect} from "react";
-import {useRouter} from "next/router";
+import {useRouter} from "next/navigation";
 
 export default function GithubFetch() {
 

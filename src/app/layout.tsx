@@ -24,16 +24,18 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  return (
-    <html lang="en" suppressHydrationWarning>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background`}
-      >
+
+
+return (
+<html lang="en" suppressHydrationWarning>
+    <body
+    className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background`}
+    >
         <GlobalProviders>
             <NavBar />
             {children}
         </GlobalProviders>
-      </body>
-    </html>
+    </body>
+</html>
   );
 }
