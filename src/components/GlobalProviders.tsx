@@ -5,6 +5,7 @@ import {AuthProvider} from "react-oidc-context";
 import {AuthConfig, cognitoAuthConfig} from "@/config/cognitoAuthConfig";
 import {QueryClient} from "@tanstack/query-core";
 import {QueryClientProvider} from "@tanstack/react-query";
+import {SidebarProvider} from "@/components/ui/sidebar";
 
 const authConfig: AuthConfig = cognitoAuthConfig;
 
@@ -17,12 +18,14 @@ export default function GlobalProviders(
         <QueryClientProvider client={queryClient}>
             <ThemeProvider
                 attribute="class"
-                defaultTheme="system"
+                defaultTheme="light"
                 enableSystem
                 disableTransitionOnChange
             >
                 <AuthProvider {...authConfig}>
-                    {children}
+                    <SidebarProvider>
+                        {children}
+                    </SidebarProvider>
                 </AuthProvider>
             </ThemeProvider>
         </QueryClientProvider>

@@ -3,6 +3,8 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import NavBar from "@/components/navbar/NavBar";
 import GlobalProviders from "@/components/GlobalProviders";
+import {SidebarTrigger} from "@/components/ui/sidebar";
+import {AppSidebar} from "@/components/sidebar/AppSidebar";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -32,8 +34,10 @@ return (
     className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background`}
     >
         <GlobalProviders>
-            <NavBar />
-            {children}
+            <AppSidebar />
+            <main>
+                {children}
+            </main>
         </GlobalProviders>
     </body>
 </html>
