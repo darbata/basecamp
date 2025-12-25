@@ -6,9 +6,10 @@ import {
     SidebarMenu, SidebarMenuButton,
     SidebarMenuItem
 } from "@/components/ui/sidebar";
-import {Box, Calendar, Home, LucideIcon, MessageCircle} from "lucide-react";
+import {Box, Calendar, CircleQuestionMark, Home, LucideIcon, MessageCircle} from "lucide-react";
 import Link from "next/link";
 import Logo from "@/components/Logo";
+import {Separator} from "@/components/ui/separator";
 
 type menuItem = {
     label: string; href: string;
@@ -40,19 +41,21 @@ const items : menuItem[] = [
 
 export function AppSidebar() {
     return (
-        <Sidebar collapsible="none" className="h-screen">
-            <SidebarHeader>
-                <div >
-                    <Logo />
-                </div>
+        <Sidebar collapsible="none" className="h-screen py-4 px-4">
+
+            <SidebarHeader className="flex pb-5">
+                <Logo className="w-16" />
             </SidebarHeader>
-            <SidebarContent>
+
+            <SidebarContent >
                 <SidebarMenu>
                     {items.map((item) => (
-                        <SidebarMenuItem key={item.label}>
-                            <SidebarMenuButton asChild>
-                                <Link href={item.href} passHref>
-                                    {<item.icon />}
+                        <SidebarMenuItem key={item.label} className="h-10 flex justify-center items-center">
+                            <SidebarMenuButton asChild >
+                                <Link className="text-muted-foreground text-sm font-medium" href={item.href} passHref>
+                                    <div >
+                                        {<item.icon size={20} />}
+                                    </div>
                                     {<span>{item.label}</span>}
                                 </Link>
                             </SidebarMenuButton>
@@ -60,8 +63,25 @@ export function AppSidebar() {
                     ))}
                 </SidebarMenu>
             </SidebarContent>
-            <SidebarFooter>
+
+            <SidebarFooter className="h-20 flex justify-center items-center p-0">
+                <Separator className="w-full my-4" />
+                <SidebarMenu>
+                    <SidebarMenuItem className="h-10 flex justify-center items-center">
+                        <SidebarMenuButton asChild >
+                            <Link className="text-muted-foreground text-sm font-medium" href="#" passHref>
+                                <div>
+                                    <CircleQuestionMark size={20} />
+                                </div>
+                                <span>
+                                    Help and Support
+                                </span>
+                            </Link>
+                        </SidebarMenuButton>
+                    </SidebarMenuItem>
+                </SidebarMenu>
             </SidebarFooter>
+
         </Sidebar>
     )
 }

@@ -36,7 +36,6 @@ return (
         <GlobalProviders>
             <AppSidebar />
             <main>
-                <ThemeToggle />
                 {children}
             </main>
         </GlobalProviders>

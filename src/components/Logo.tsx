@@ -1,7 +1,9 @@
 import Image from "next/image";
 
-export default function Logo() {
+export default function Logo({className} : { className : string | null }) {
     return (
-        <Image width={983} height={612} src="/logo.png" alt="DSEC Logo" />
+        <div className={`relative aspect-[983/612] ${className}`}>
+            <Image src="/logo.png" alt="DSEC Logo" fill className="object-contain" />
+        </div>
     )
 }
