@@ -16,7 +16,7 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 const spaceGrotesk = Space_Grotesk({
-    variable: "--font-space",
+    variable: "--font-space-grotesk-sans",
     subsets: ["latin"]
 })
 
