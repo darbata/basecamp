@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
-import {Inter, JetBrains_Mono} from "next/font/google";
+import {Inter, JetBrains_Mono, Space_Grotesk} from "next/font/google";
 import "./globals.css";
 import GlobalProviders from "@/components/GlobalProviders";
-import {AppSidebar} from "@/components/sidebar/AppSidebar";
-import ThemeToggle from "@/components/ThemeToggle";
+import NavBar from "@/components/navbar/NavBar";
 
 const interSans = Inter({
     variable: "--font-inter-sans",
@@ -14,6 +13,11 @@ const jetbrainsMono = JetBrains_Mono({
     variable: "--font-jetbrains-mono",
     subsets: ["latin"],
     display: "swap"
+})
+
+const spaceGrotesk = Space_Grotesk({
+    variable: "--font-space",
+    subsets: ["latin"]
 })
 
 export const metadata: Metadata = {
@@ -31,10 +35,10 @@ export default function RootLayout({
 return (
 <html lang="en" suppressHydrationWarning>
     <body
-    className={`${interSans.variable} ${jetbrainsMono.variable} font-sans antialiased bg-background`}
+    className={`${interSans.variable} ${jetbrainsMono.variable} ${spaceGrotesk.variable} font-sans antialiased bg-background`}
     >
         <GlobalProviders>
-            <AppSidebar />
+            <NavBar />
             <main>
                 {children}
             </main>

@@ -1,9 +1,7 @@
-import Image from "next/image";
-
-export default function Logo({className} : { className : string | null }) {
+export default function Logo() {
     return (
-        <div className={`relative aspect-[983/612] ${className}`}>
-            <Image src="/logo.png" alt="DSEC Logo" fill className="object-contain" />
-        </div>
+        <h1 className="font-[family-name:var(--font-space)]">
+            DSEC
+        </h1>
     )
 }
