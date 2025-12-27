@@ -35,7 +35,7 @@ export default function RootLayout({
 return (
 <html lang="en" suppressHydrationWarning>
     <body
-    className={`${interSans.variable} ${jetbrainsMono.variable} ${spaceGrotesk.variable} font-sans antialiased bg-background`}
+        className={`${interSans.variable} ${jetbrainsMono.variable} ${spaceGrotesk.variable} font-sans antialiased bg-background max-w-[1140px] m-auto`}
     >
         <GlobalProviders>
             <NavBar />

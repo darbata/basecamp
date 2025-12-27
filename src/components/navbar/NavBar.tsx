@@ -4,7 +4,7 @@ import AuthStatus from "@/components/navbar/AuthStatus";
 
 export default function NavBar() {
     return (
-        <nav className="px-20 flex justify-between items-center w-full bg-background border-b h-16">
+        <nav className="flex justify-between items-center w-full bg-background border-b h-16">
             <Logo />
             <Navigation />
             <AuthStatus />
