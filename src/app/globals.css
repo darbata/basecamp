@@ -66,13 +66,13 @@
     --destructive: #E54D2E;
 
     --border: #DBDADC;
-    --input: #EBABC2;
+    --input: #EBEBEB;
     --ring: #D63384;
 }
 
 @layer base {
     * {
-        @apply border-border outline-ring/50;
+        @apply border-border outline-ring/80;
     }
     body {
         @apply bg-background text-foreground font-sans;
