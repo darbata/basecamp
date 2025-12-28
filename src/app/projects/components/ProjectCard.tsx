@@ -1,8 +1,8 @@
 import {Button} from "@/components/ui/button";
 import {Github, MessageSquare} from "lucide-react";
-import {Avatar} from "@/app/projects/components/Avatar";
 import {LanguageTag} from "@/app/projects/components/LanguageTag";
 import {GithubStats} from "@/app/projects/components/GithubStats";
+import Image from "next/image";
 
 export function ProjectCard(
     {user, userAvatarUrl, language, projectTitle, projectDescription, starCount, forkCount, contributorCount, repositoryLink}:
@@ -23,7 +23,11 @@ export function ProjectCard(
             <div className="flex flex-col justify-evenly w-full h-full">
                 <div className="flex justify-between items-center pr-4">
                     <div className="flex items-center gap-2">
-                        <Avatar size="24"/>
+                        <img
+                            src={userAvatarUrl}
+                            alt="github pfp"
+                            className="w-14 aspect-square rounded-full"
+                        />
                         <p className="text-muted-foreground text-xl">{user}</p>
                     </div>
                     <LanguageTag language="Typescript" fill="#3178C6" textColour="#FFFFFF" />

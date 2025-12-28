@@ -9,7 +9,7 @@ export function ProjectGalleryCategoryControls({handleSet, activeCategory} : {ha
                 <ProjectCategory handleClick={() => handleSet("featured")} active={activeCategory == "featured"}  icon={<TagIcon size="16"/>}>DSEC Featured</ProjectCategory>
                 <ProjectCategory handleClick={() => handleSet("community")} active={activeCategory == "community"} icon={<GlobeIcon size={16}/>}>Community</ProjectCategory>
             </div>
-            <hr className="mb-6"/>
+            <hr/>
         </div>
     )
 }

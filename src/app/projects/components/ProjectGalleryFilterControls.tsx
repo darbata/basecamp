@@ -23,7 +23,7 @@ export function ProjectGalleryFilterControls({
                 onChange={(event) => setSearchFilter(event.target.value)}
             />
             <DropdownMenu>
-                <DropdownMenuTrigger>
+                <DropdownMenuTrigger asChild>
                     <Button
                         className="text-muted-foreground cursor-pointer hover:bg-muted bg-background border-1 border-border rounded-4xl max-w-[120px]">
                         <AngledBracketsIcon size="16"/>
