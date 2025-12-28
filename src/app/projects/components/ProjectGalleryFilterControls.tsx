@@ -17,7 +17,7 @@ export function ProjectGalleryFilterControls({
     return (
         <div className="flex gap-2">
             <Input
-                className="text-muted-foreground bg-background border-1 border-border rounded-4xl max-w-[200px]"
+                className={`${searchFilter === "" ? "text-muted-foreground" : "text-foreground"} bg-background border-1 border-border rounded-4xl max-w-[200px]`}
                 placeholder="Search..."
                 value={searchFilter}
                 onChange={(event) => setSearchFilter(event.target.value)}

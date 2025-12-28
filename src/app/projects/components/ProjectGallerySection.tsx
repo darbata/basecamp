@@ -19,7 +19,7 @@ export function ProjectGallerySection() {
         <section>
             <ProjectGalleryCategoryControls handleSet={handleSet} activeCategory={activeCategory}  />
             <div className="flex flex-col gap-2">
-                <ProjectGalleryFilterControls searchFilter={searchFilter} />
+                <ProjectGalleryFilterControls searchFilter={searchFilter} setSearchFilter={setSearchFilter} />
                 {activeCategory == "featured" && <FeaturedProjectsDescription />}
                 <ProjectGallery />
             </div>
